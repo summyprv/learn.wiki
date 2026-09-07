@@ -1,1 +1,1 @@
-Welcome to the learn wiki!
+自己学習の共有用Wikiです。
